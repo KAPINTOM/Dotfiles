@@ -10,9 +10,11 @@ hdmi_active() {
 if hdmi_active; then
 	xrandr --output eDP-1 --primary --auto --output HDMI-1 --off
     	setxkbmap latam
+	feh --bg-fill --randomize ~/Wallpapers/*
 else
 	xrandr --output HDMI-1 --primary --mode 1920x1080 --rate 75 --output eDP-1 --off
 	setxkbmap es
+	feh --bg-fill --randomize ~/Wallpapers/*
 fi
 
 #setxkbmap es

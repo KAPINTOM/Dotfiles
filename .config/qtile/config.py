@@ -19,7 +19,9 @@ from libqtile.utils import send_notification
 # =============================================
 
 mod = "mod4"
-terminal = "kitty"
+
+#terminal = "kitty"
+terminal = "alacritty"
 
 brightup = "XF86MonBrightnessUp"
 brightdown = "XF86MonBrightnessDown"
@@ -94,11 +96,12 @@ keys = [
     # Terminal
     Key([mod], "Return", lazy.spawn(terminal)),
     # Power menu – fixed to use expanduser
+    # Toggle screen script
     Key(
         [mod],
         "p",
         lazy.spawn(
-            ["bash", os.path.expanduser("~/.config/qtile/scripts/rofi-power-menu.sh")]
+            ["bash", os.path.expanduser("~/.config/qtile/scripts/togglemonitor.sh")]
         ),
     ),
     
@@ -139,9 +142,9 @@ keys = [
     
     # Volume
     
-    Key([], volup, lazy.spawn("amixer -c 2 sset Master 5%+")),
-    Key([], voldown, lazy.spawn("amixer -c 2 sset Master 5%-")),
-    Key([], volmute, lazy.spawn("amixer -c 2 sset Master toggle")),
+    Key([], volup, lazy.spawn("amixer sset Master 5%+")),
+    Key([], voldown, lazy.spawn("amixer sset Master 5%-")),
+    Key([], volmute, lazy.spawn("amixer sset Master toggle")),
     
     # Media
     
@@ -186,7 +189,7 @@ for i in groups:
 
 # Using a single variable for margins to ensure consistency across layouts and bars
 
-margins = 3
+margins = 0
 borders = 2
 
 layouts = [
@@ -257,24 +260,24 @@ screens = [
                 ),
                 widget.GroupBox(highlight_method="block"),
                 widget.CurrentLayout(foreground=colors["primary"], padding=10),
-                widget.TaskList(
-                    max_title_width=200,
-                    highlight_method="block",
-                    border=colors["dark_primary"],
-                    txt_floating="[F] {}",
-                    txt_maximized="[] {}",
-                    txt_minimized="[M] {}",
-                    # stretch=True,
-                    icon_size=20,
-                    # max_title_width=50,
-                    fontsize=12,
-                    margin_x=0,
-                    margin_y=0,
-                    padding_x=5,
-                    padding_y=2 ,
-                    borderwidth=0,
-                    rounded=False,
-                ),
+                #widget.TaskList(
+                #    max_title_width=200,
+                #    highlight_method="block",
+                #    border=colors["dark_primary"],
+                #    txt_floating="[F] {}",
+                #    txt_maximized="[] {}",
+                #    txt_minimized="[M] {}",
+                #    # stretch=True,
+                #    icon_size=20,
+                #    # max_title_width=50,
+                #    fontsize=12,
+                #    margin_x=0,
+                #    margin_y=0,
+                #    padding_x=5,
+                #    padding_y=2 ,
+                #    borderwidth=0,
+                #    rounded=False,
+                #),
                 widget.QuickExit(default_text="[ ⏻ ]"),
                 widget.Systray(icon_size=16, padding=5),
                 widget.Sep(linewidth=0, padding=10),

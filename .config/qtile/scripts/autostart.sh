@@ -1,12 +1,17 @@
 #!/bin/bash
 
 #picom &
-nitrogen --restore &
+#nitrogen --restore &
 #nm-applet &
-dunst &
+#dunst &
 #thunar --daemon &
 
-#/usr/lib/xdg-desktop-portal-gtk &
-#/usr/lib/xdg-desktop-portal &
+/usr/libexec/xdg-desktop-portal-gtk &
+/usr/libexec/xdg-desktop-portal &
 
-/usr/libexec/xfce-polkit &
+
+#/usr/libexec/xfce-polkit &
+
+/usr/libexec/polkit-mate-authentication-agent-1 &
+
+feh --bg-fill --randomize ~/Wallpapers/* &
