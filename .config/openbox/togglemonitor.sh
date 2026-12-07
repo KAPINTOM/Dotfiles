@@ -9,15 +9,15 @@ hdmi_active() {
 
 if hdmi_active; then
 	xrandr --output eDP-1 --primary --auto --output HDMI-1 --off
-    setxkbmap latam
-	nitrogen --restore 
+	setxkbmap latam
+	#nitrogen --restore 
 else
 	xrandr --output HDMI-1 --primary --mode 1920x1080 --rate 75 --output eDP-1 --off
 	setxkbmap es
-	nitrogen --restore 
+	#nitrogen --restore 
 fi
 
 #setxkbmap es
-feh --bg-fill --randomize Wallpapers
+feh --bg-fill --randomize /home/Wallpapers
 
 echo "Display toggled (HDMI active: $(hdmi_active && echo yes || echo no))"

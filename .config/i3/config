@@ -263,7 +263,7 @@ bindsym XF86AudioPrev exec playerctl previous
 
 # Toggle active monitor using custom script
 
-bindsym $mod+Shift+p exec sh ~/.config/i3/scripts/togglemonitor.sh
+bindsym $mod+Shift+p exec sh ~/.config/togglemonitor.sh
 
 # Start PolyBar
 
