@@ -3,9 +3,10 @@
 #startup_mode = "Maximized"
 
 [font]
-size = 10.0
+size = 10
 
 # Set default font style to Bold
+
 [font.normal]
 family = "monospace"
 style = "Bold"
@@ -16,7 +17,7 @@ style = "Bold"
 
 [colors.primary]
 # Rich dark orange background
-background = "#000000"
+background = "#1a1a1a"
 # Bright white foreground/font color
 #foreground = "#FFFFFF"
 
