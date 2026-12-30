@@ -1,0 +1,14 @@
+#nitrogen --restore &
+
+exec setxkbmap latam &
+xrdb -merge ~/.Xresources &
+
+#/usr/libexec/polkit-mate-authentication-agent-1 &
+#/usr/libexec/xdg-desktop-portal-gtk &
+#/usr/libexec/xdg-desktop-portal &
+
+# ARCH
+
+/usr/lib/mate-polkit/polkit-mate-authentication-agent-1 &
+/usr/lib/xdg-desktop-portal-gtk &
+/usr/lib/xdg-desktop-portal &
